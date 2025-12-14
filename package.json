@@ -7,7 +7,7 @@
     "assets-mapper": "lib/bin/assets-mapper.js"
   },
   "scripts": {
-    "build": "npm run format && node build.js",
+    "build": "node init && npm run format && node build.js",
     "format": "prettier --write \"src/**/*.ts\" \"bin/**/*.ts\" \"*.js\"",
     "format:check": "prettier --check \"src/**/*.ts\" \"bin/**/*.ts\" \"*.js\"",
     "type-check": "tsc --noEmit",
